@@ -10,6 +10,10 @@ Licenciatura en Ciencia de Datos para Negocios, 5.º semestre, 2026-2 · Equipo 
 
 **La página:** https://catoxp.github.io/torre-del-caribe-unrc-2026/
 
+**Presentación resumida:** [PDF](slides/torre_del_caribe_deck.pdf) · [PowerPoint](slides/torre_del_caribe_deck.pptx)
+
+<p align="center"><a href="slides/torre_del_caribe_deck.pdf"><img src="slides/preview.png" width="100%" alt="Presentación de Torre del Caribe"></a></p>
+
 ---
 
 ## En una página
@@ -83,6 +87,7 @@ esos mismos datos: le recomienda el sur, en meses tranquilos, y nunca le vende u
 datos/             Tablas limpias (silver), resultados (gold), diccionario de datos y lo poco del crudo que se usa
 herramientas/      Hadoop para Windows (Spark lo necesita para escribir archivos) y las fuentes de letra
 requirements.txt   Las librerías de Python, con versión fija
+slides/            Presentación resumida del proyecto (PDF y PowerPoint)
 ```
 
 ### Dónde está cada materia
